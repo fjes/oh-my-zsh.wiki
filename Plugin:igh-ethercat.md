@@ -1,0 +1,10 @@
+## The igh-ethercat Plugin
+
+The [igh-ethercat](https://github.com/fjes/oh-my-zsh/tree/master/plugins/igh-ethercat) plugin provides sub-command expansion for the [IgH EtherCAT](http://etherlab.org/en/ethercat/) tool to work with the master.
+
+Enable it by adding _igh-ethercat_ to the [_plugins array_](https://github.com/robbyrussell/oh-my-zsh/blob/master/templates/zshrc.zsh-template#L54) before sourcing OMZ (see [[Plugins]]).
+
+## TODO: Aliases
+
+| Alias                | Command                                                                                                                                 |
+|:---------------------|:----------------------------------------------------------------------------------------------------------------------------------------|
