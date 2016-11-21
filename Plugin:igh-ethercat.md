@@ -8,3 +8,13 @@ Enable it by adding _igh-ethercat_ to the [_plugins array_](https://github.com/r
 
 | Alias                | Command                                                                                                                                 |
 |:---------------------|:----------------------------------------------------------------------------------------------------------------------------------------|
+| ecm                  | ethercat master         |
+| ecs                  | ethercat slaves         |
+| ecsv                 | ethercat slaves -v      |
+| ecst                 | ethercat state          |
+| ecre                 | ethercat rescan         |
+| ecup                 | ethercat upload         |
+| ecdo                 | ethercat download       |
+| ecsr                 | ethercat sii_read       |
+| ecsw                 | ethercat sii_write      |
+tbc.
