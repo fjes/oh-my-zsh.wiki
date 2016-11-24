@@ -14,7 +14,11 @@ Enable it by adding _igh-ethercat_ to the [_plugins array_](https://github.com/r
 | ecst                 | ethercat state          |
 | ecre                 | ethercat rescan         |
 | ecup                 | ethercat upload         |
-| ecdo                 | ethercat download       |
+| ecdown               | ethercat download       |
 | ecsr                 | ethercat sii_read       |
 | ecsw                 | ethercat sii_write      |
+| ecrr                 | ethercat reg_read       |
+| ecrw                 | ethercat reg_write      |
+| ecsdos               | ethercat sdos           |
+
 tbc.
